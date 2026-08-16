@@ -1,0 +1,136 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   ROOT VARIABLES
+=========================== */
+
+:root{
+
+--bg:#121212;
+--surface:#1E1E1E;
+--card:#252525;
+
+--primary:#FF5A1F;
+--primary-light:#FF7A00;
+
+--success:#22C55E;
+--danger:#EF4444;
+
+--white:#FFFFFF;
+--grey:#BDBDBD;
+
+--radius:18px;
+
+--transition:.35s;
+
+}
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+
+margin:0;
+padding:0;
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:var(--bg);
+
+color:var(--white);
+
+}
+
+/* ===========================
+   LINKS
+=========================== */
+
+a{
+
+text-decoration:none;
+color:inherit;
+
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+button{
+
+border:none;
+cursor:pointer;
+
+transition:var(--transition);
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+input{
+
+outline:none;
+
+border:none;
+
+}
+
+/* ===========================
+   IMAGES
+=========================== */
+
+img{
+
+width:100%;
+
+display:block;
+
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:var(--primary);
+
+border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#1a1a1a;
+
+}

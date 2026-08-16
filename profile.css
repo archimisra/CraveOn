@@ -1,0 +1,341 @@
+/*==================================
+    PAGE
+==================================*/
+
+body{
+
+    background:#121212;
+    color:white;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+.profile-container{
+
+    width:90%;
+    max-width:1000px;
+
+    margin:50px auto;
+
+}
+
+
+
+/*==================================
+    HEADER
+==================================*/
+
+
+header{
+
+    margin-bottom:40px;
+
+}
+
+
+header h1{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+
+header p{
+
+    color:#999;
+
+}
+
+
+
+/*==================================
+    PROFILE CARD
+==================================*/
+
+
+.profile-card{
+
+    background:#1E1E1E;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+
+    animation:fade .6s ease;
+
+}
+
+
+
+@keyframes fade{
+
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+
+}
+
+
+
+
+/*==================================
+    AVATAR
+==================================*/
+
+
+.avatar{
+
+    width:120px;
+
+    height:120px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:linear-gradient(
+    135deg,
+    #FF5A1F,
+    #FF7A00
+    );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:50px;
+
+    margin-bottom:20px;
+
+    animation:float 3s infinite;
+
+}
+
+
+
+@keyframes float{
+
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+
+}
+
+
+
+
+
+.profile-card h2{
+
+    font-size:30px;
+
+    margin-bottom:8px;
+
+}
+
+
+.profile-card p{
+
+    color:#aaa;
+
+}
+
+
+
+
+/*==================================
+    EDIT BUTTON
+==================================*/
+
+
+.edit-btn{
+
+    margin-top:25px;
+
+    padding:14px 30px;
+
+    border-radius:30px;
+
+    background:#FF5A1F;
+
+    color:white;
+
+    font-weight:600;
+
+}
+
+
+.edit-btn:hover{
+
+    background:#FF7A00;
+
+}
+/*==================================
+    STATS
+==================================*/
+
+
+.stats{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+    margin:35px 0;
+
+}
+
+
+
+.profile-stat{
+
+    background:#1E1E1E;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.profile-stat:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 15px 30px rgba(255,90,31,.2);
+
+}
+
+
+
+.profile-stat i{
+
+    font-size:35px;
+
+    color:#FF5A1F;
+
+    margin-bottom:15px;
+
+}
+
+
+
+.profile-stat h2{
+
+    font-size:35px;
+
+}
+
+
+
+/*==================================
+    ACTION BUTTONS
+==================================*/
+
+
+.actions{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+
+
+.actions button{
+
+    padding:18px;
+
+    border-radius:15px;
+
+    background:#1E1E1E;
+
+    color:white;
+
+    text-align:left;
+
+    font-size:17px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+}
+
+
+
+.actions button:hover{
+
+    background:#FF5A1F;
+
+    transform:translateX(10px);
+
+}
+
+
+
+/*==================================
+    RESPONSIVE
+==================================*/
+
+
+@media(max-width:700px){
+
+
+.stats{
+
+grid-template-columns:1fr;
+
+}
+
+
+.profile-container{
+
+width:95%;
+
+}
+
+
+}

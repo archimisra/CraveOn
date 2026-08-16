@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CraveOn | Stores</title>
+
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/stores.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="navbar"></div>
+    <div class="splash-screen" id="splash">
+
+    <div class="logo">
+
+        <span>Crave</span><b>On</b>
+
+    </div>
+
+    <p>
+        Your cravings, delivered smarter 🍔
+    </p>
+
+</div>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <h1>Crave<span>On</span></h1>
+        </div>
+
+        <ul>
+
+            <li onclick="location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li class="active">
+                <i class="fa-solid fa-store"></i>
+                Stores
+            </li>
+
+            <li onclick="location.href='cart.html'">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart
+            </li>
+
+            <li>
+                <i class="fa-solid fa-clock-rotate-left"></i>
+                Orders
+            </li>
+
+            <li>
+                <i class="fa-solid fa-heart"></i>
+                Favorites
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gift"></i>
+                Rewards
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Navbar -->
+
+        <nav class="topbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search food or stores...">
+
+            </div>
+
+            <div class="profile">
+
+                <img src="assets/images/profile.jpg">
+
+                <div>
+
+                    <h4>Lamar</h4>
+
+                    <p>Student</p>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- Banner -->
+
+        <section class="banner">
+
+            <div class="banner-content">
+
+                <h1>
+
+                    Discover Amazing Campus Food 🍔
+
+                </h1>
+
+                <p>
+
+                    Order from multiple stores in one cart.
+
+                </p>
+
+                <button>
+
+                    Start Ordering
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Categories -->
+
+        <section class="categories">
+
+            <button class="active">All</button>
+
+            <button>Burgers</button>
+
+            <button>Pizza</button>
+
+            <button>Coffee</button>
+
+            <button>Maggi</button>
+
+            <button>Drinks</button>
+
+            <button>Desserts</button>
+
+        </section>
+
+        <!-- Featured Stores -->
+
+        <section>
+
+            <div class="heading">
+
+                <h2>Featured Stores</h2>
+
+                <a href="#">View All</a>
+
+            </div>
+
+            <div class="store-grid">
+
+                <div class="store-card">
+
+                    <img src="assets/images/store1.jpg">
+
+                    <div class="store-info">
+
+                        <h3>Food Court</h3>
+
+                        <p>⭐ 4.8 • 15 mins</p>
+
+                        <span>Open</span>
+
+                        <button>Browse Menu</button>
+
+                    </div>
+
+                </div>
+
+                <div class="store-card">
+
+                    <img src="assets/images/store2.jpg">
+
+                    <div class="store-info">
+
+                        <h3>Café 96</h3>
+
+                        <p>⭐ 4.9 • 5 mins</p>
+
+                        <span>Open</span>
+
+                        <button>Browse Menu</button>
+
+                    </div>
+
+                </div>
+
+                <div class="store-card">
+
+                    <img src="assets/images/store3.jpg">
+
+                    <div class="store-info">
+
+                        <h3>Juice Corner</h3>
+
+                        <p>⭐ 4.7 • 3 mins</p>
+
+                        <span>Open</span>
+
+                        <button>Browse Menu</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Popular Items -->
+
+        <section class="popular-food">
+
+            <div class="heading">
+
+                <h2>Popular Items 🔥</h2>
+
+                <a href="#">View All</a>
+
+            </div>
+            <div class="search-panel">
+
+
+<input 
+type="text"
+id="searchFood"
+placeholder="🔍 Search food...">
+
+
+<select id="categoryFilter">
+
+<option value="all">
+All Categories
+</option>
+
+<option value="Fast Food">
+Fast Food
+</option>
+
+<option value="Dessert">
+Desserts
+</option>
+
+<option value="Beverage">
+Beverages
+</option>
+
+</select>
+
+
+
+<select id="priceFilter">
+
+<option value="all">
+Sort By Price
+</option>
+
+<option value="low">
+Low To High
+</option>
+
+<option value="high">
+High To Low
+</option>
+
+</select>
+
+
+
+<select id="timeFilter">
+
+<option value="all">
+Preparation Time
+</option>
+
+<option value="fast">
+Under 5 mins
+</option>
+
+<option value="medium">
+Under 10 mins
+</option>
+
+</select>
+
+
+</div>
+
+
+
+<div id="foodContainer">
+
+</div>
+
+            <div class="food-grid">
+                                <!-- Food Card 1 -->
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/burger.jpg" alt="Cheese Burger">
+
+                    <div class="food-info">
+
+                        <span class="store-name">
+                            Food Court
+                        </span>
+
+                        <h3>Cheese Burger</h3>
+
+                        <p>⭐ 4.8 • ⏱ 8 mins</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹120
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Food Card 2 -->
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/pizza.jpg" alt="Pizza">
+
+                    <div class="food-info">
+
+                        <span class="store-name">
+                            Food Court
+                        </span>
+
+                        <h3>Margherita Pizza</h3>
+
+                        <p>⭐ 4.9 • ⏱ 12 mins</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹180
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Food Card 3 -->
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/coffee.jpg" alt="Coffee">
+
+                    <div class="food-info">
+
+                        <span class="store-name">
+                            Café 96
+                        </span>
+
+                        <h3>Cold Coffee</h3>
+
+                        <p>⭐ 4.7 • ⏱ 3 mins</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹90
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Food Card 4 -->
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/maggi.jpg" alt="Maggi">
+
+                    <div class="food-info">
+
+                        <span class="store-name">
+                            Snack Hub
+                        </span>
+
+                        <h3>Cheese Maggi</h3>
+
+                        <p>⭐ 4.6 • ⏱ 8 mins</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹80
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Food Card 5 -->
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/fries.jpg" alt="Fries">
+
+                    <div class="food-info">
+
+                        <span class="store-name">
+                            Food Court
+                        </span>
+
+                        <h3>French Fries</h3>
+
+                        <p>⭐ 4.8 • ⏱ 5 mins</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹70
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Food Card 6 -->
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/brownie.jpg" alt="Brownie">
+
+                    <div class="food-info">
+
+                        <span class="store-name">
+                            Bakery
+                        </span>
+
+                        <h3>Chocolate Brownie</h3>
+
+                        <p>⭐ 4.9 • ⏱ 2 mins</p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹60
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Floating Cart -->
+
+        <button class="floating-cart">
+
+            <i class="fa-solid fa-cart-shopping"></i>
+
+            <span id="cartCount">0</span>
+
+        </button>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+
+                © 2026 CraveOn • Campus Food Ordering Platform
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="js/stores.js"></script>
+    <div class="cart-toast" id="cartToast">
+
+
+<h3>
+🛒 Added To Cart
+</h3>
+
+
+<p id="cartMessage">
+
+Food added successfully
+
+</p>
+
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,352 @@
+/*==================================
+    PAGE
+==================================*/
+
+body{
+
+    background:#121212;
+    color:white;
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+.tracking-container{
+
+    width:90%;
+    max-width:900px;
+
+    margin:50px auto;
+
+}
+
+
+/*==================================
+    HEADER
+==================================*/
+
+header{
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+
+header h1{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+
+header p{
+
+    color:#BDBDBD;
+
+}
+
+
+/*==================================
+    ORDER CARD
+==================================*/
+
+
+.order-card{
+
+    background:#1E1E1E;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.4);
+
+}
+
+
+
+/*==================================
+    ORDER HEADER
+==================================*/
+
+
+.order-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:35px;
+
+}
+
+
+.order-header h2{
+
+    font-size:26px;
+
+}
+
+
+.status{
+
+    background:#FF5A1F;
+
+    padding:10px 22px;
+
+    border-radius:30px;
+
+    font-weight:600;
+
+}
+
+
+
+/*==================================
+    TIMER
+==================================*/
+
+
+.timer-box{
+
+    background:linear-gradient(135deg,#FF5A1F,#FF7A00);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+}
+
+
+.timer-box i{
+
+    font-size:35px;
+
+    margin-bottom:15px;
+
+}
+
+
+.timer-box h2{
+
+    font-size:45px;
+
+}
+
+
+.timer-box p{
+
+    opacity:.9;
+
+}
+
+
+
+/*==================================
+    TIMELINE
+==================================*/
+
+
+.timeline{
+
+    position:relative;
+
+}
+
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:25px;
+
+    top:0;
+
+    height:100%;
+
+    width:3px;
+
+    background:#333;
+
+}
+
+
+
+.step{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+    position:relative;
+
+}
+
+
+.circle{
+
+    width:52px;
+
+    height:52px;
+
+    background:#333;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:2;
+
+    transition:.3s;
+
+}
+
+
+.step.active .circle{
+
+    background:#FF5A1F;
+
+    box-shadow:0 0 20px rgba(255,90,31,.5);
+
+}
+
+
+.step h3{
+
+    margin-bottom:8px;
+
+}
+
+
+.step p{
+
+    color:#999;
+
+}
+
+
+
+/*==================================
+    BUTTON
+==================================*/
+
+
+.order-card button{
+
+    width:100%;
+
+    padding:16px;
+
+    border-radius:15px;
+
+    background:#FF5A1F;
+
+    color:white;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    margin-top:20px;
+
+}
+
+
+.order-card button:hover{
+
+    background:#FF7A00;
+
+}
+
+
+
+/*==================================
+    COMPLETED ANIMATION
+==================================*/
+
+
+.completed{
+
+    animation:celebrate 1s infinite alternate;
+
+}
+
+
+@keyframes celebrate{
+
+
+from{
+
+transform:scale(1);
+
+}
+
+
+to{
+
+transform:scale(1.05);
+
+}
+
+
+}
+
+
+
+/*==================================
+    RESPONSIVE
+==================================*/
+
+
+@media(max-width:600px){
+
+
+.tracking-container{
+
+width:95%;
+
+}
+
+
+.order-card{
+
+padding:25px;
+
+}
+
+
+.order-header{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+
+.timer-box h2{
+
+font-size:35px;
+
+}
+
+
+}

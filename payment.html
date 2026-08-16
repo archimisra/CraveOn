@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>CraveOn | Payment</title>
+
+    <link rel="stylesheet" href="css/global.css">
+
+    <link rel="stylesheet" href="css/payment.css">
+    <link rel="stylesheet" href="css/notification.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div class="splash-screen" id="splash">
+
+    <div class="logo">
+
+        <span>Crave</span><b>On</b>
+
+    </div>
+
+    <p>
+        Your cravings, delivered smarter 🍔
+    </p>
+
+</div>
+
+<div class="container">
+
+<header>
+
+<h1>
+
+Complete Payment
+
+</h1>
+
+<p>
+
+Choose your preferred payment method.
+
+</p>
+
+</header>
+
+<div class="payment-layout">
+
+<!-- LEFT -->
+
+<div class="payment-box">
+
+<h2>
+
+Payment Methods
+
+</h2>
+
+<div class="methods">
+
+<button class="method active">
+
+<i class="fa-brands fa-google-pay"></i>
+
+UPI
+
+</button>
+
+<button class="method">
+
+<i class="fa-regular fa-credit-card"></i>
+
+Card
+
+</button>
+
+<button class="method">
+
+<i class="fa-solid fa-building-columns"></i>
+
+Net Banking
+
+</button>
+
+<button class="method">
+
+<i class="fa-solid fa-money-bill-wave"></i>
+
+Cash
+
+</button>
+
+</div>
+
+<form id="paymentForm">
+
+<input
+type="text"
+placeholder="Card Holder Name">
+
+<input
+type="text"
+placeholder="Card Number">
+
+<div class="row">
+
+<input
+type="text"
+placeholder="MM / YY">
+
+<input
+type="password"
+placeholder="CVV">
+
+</div>
+
+<button
+type="submit"
+id="payNow">
+
+Pay Now
+
+</button>
+
+</form>
+
+</div>
+
+<!-- RIGHT -->
+
+<div class="summary">
+
+<h2>
+
+Order Summary
+
+</h2>
+
+<div class="summary-row">
+
+<span>Total Amount</span>
+
+<span id="paymentTotal">
+
+₹0
+
+</span>
+
+</div>
+
+<div class="summary-row">
+
+<span>Estimated Prep</span>
+
+<span id="prepTime">
+
+0 mins
+
+</span>
+
+</div>
+
+<hr>
+
+<div class="summary-row">
+
+<span>Status</span>
+
+<span>
+
+Awaiting Payment
+
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="js/payment.js"></script>
+
+
+<div class="toast" id="toast">
+
+    <h3 id="toastTitle">
+        CraveOn
+    </h3>
+
+    <p id="toastMessage">
+        Notification
+    </p>
+
+</div>
+
+
+<script src="js/notification.js"></script>
+
+
+</body>
+
+</html>
+
+</body>
+
+</html>

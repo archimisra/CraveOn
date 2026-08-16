@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CraveOn Dashboard</title>
+
+    <<link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/dashboard.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+    <div id="navbar"></div>
+    <div class="splash-screen" id="splash">
+
+    <div class="logo">
+
+        <span>Crave</span><b>On</b>
+
+    </div>
+
+    <p>
+        Your cravings, delivered smarter 🍔
+    </p>
+
+</div>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h1>Crave<span>On</span></h1>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-store"></i>
+                Stores
+            </li>
+
+            <li>
+                <i class="fa-solid fa-bowl-food"></i>
+                Menu
+            </li>
+
+            <li>
+                <i class="fa-solid fa-cart-shopping"></i>
+                Cart
+            </li>
+
+            <li>
+                <i class="fa-solid fa-bag-shopping"></i>
+                Orders
+            </li>
+
+            <li>
+                <i class="fa-solid fa-heart"></i>
+                Favorites
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gift"></i>
+                Rewards
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <!-- Top Navbar -->
+
+        <nav class="topbar">
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    placeholder="Search burgers, pizza, coffee...">
+
+            </div>
+
+            <div class="top-right">
+
+                <div class="notification">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                    <span>3</span>
+
+                </div>
+
+                <div class="profile">
+
+                    <img src="assets/images/profile.jpg">
+
+                    <div>
+
+                        <h4 id="username">
+                            Lamar
+                        </h4>
+
+                        <p>
+                            Student
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+        <!-- Welcome Banner -->
+
+        <section class="hero">
+
+            <div class="hero-left">
+
+                <h1>
+
+                    Good Afternoon 👋
+
+                </h1>
+
+                <h2>
+
+                    What are you craving today?
+
+                </h2>
+
+                <p>
+
+                    Order from multiple campus stores with one checkout.
+
+                </p>
+
+                <button>
+
+                    Explore Food
+
+                </button>
+
+            </div>
+
+            <div class="hero-right">
+
+                <img
+                    src="assets/images/burger.png"
+                    alt="Burger">
+
+            </div>
+
+        </section>
+
+        <!-- Categories -->
+
+        <section class="categories">
+
+            <h2>
+
+                Categories
+
+            </h2>
+
+            <div class="category-grid">
+
+                <div class="category-card">
+
+                    🍕
+
+                    <p>Pizza</p>
+
+                </div>
+
+                <div class="category-card">
+
+                    🍔
+
+                    <p>Burgers</p>
+
+                </div>
+
+                <div class="category-card">
+
+                    ☕
+
+                    <p>Coffee</p>
+
+                </div>
+
+                <div class="category-card">
+
+                    🍜
+
+                    <p>Maggi</p>
+
+                </div>
+
+                <div class="category-card">
+
+                    🧃
+
+                    <p>Drinks</p>
+
+                </div>
+
+                <div class="category-card">
+
+                    🍰
+
+                    <p>Desserts</p>
+                    <section class="recommendation-section">
+
+<h2>
+🔥 Recommended For You
+</h2>
+
+
+<div id="recommendationBox" class="food-grid">
+
+</div>
+
+
+</section>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Popular Stores -->
+
+        <section class="stores">
+
+            <div class="heading">
+
+                <h2>
+
+                    Popular Stores
+
+                </h2>
+
+                <a href="#">
+
+                    View All
+
+                </a>
+
+            </div>
+
+            <div class="store-grid">
+
+                <div class="store-card">
+
+                    <img
+                        src="assets/images/store1.jpg">
+
+                    <div class="store-info">
+
+                        <h3>
+
+                            Food Court
+
+                        </h3>
+
+                        <p>
+
+                            ⭐ 4.8 • 15 mins
+
+                        </p>
+
+                        <span>
+
+                            Open
+
+                        </span>
+
+                        <button>
+
+                            Visit Store
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="store-card">
+
+                    <img
+                        src="assets/images/store2.jpg">
+
+                    <div class="store-info">
+
+                        <h3>
+
+                            Café 96
+
+                        </h3>
+
+                        <p>
+
+                            ⭐ 4.9 • 8 mins
+
+                        </p>
+
+                        <span>
+
+                            Open
+
+                        </span>
+
+                        <button>
+
+                            Visit Store
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="store-card">
+
+                    <img
+                        src="assets/images/store3.jpg">
+
+                    <div class="store-info">
+
+                        <h3>
+
+                            Juice Corner
+
+                        </h3>
+
+                        <p>
+
+                            ⭐ 4.7 • 5 mins
+
+                        </p>
+
+                        <span>
+
+                            Open
+
+                        </span>
+
+                        <button>
+
+                            Visit Store
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+                <!-- Trending Food -->
+
+        <section class="trending">
+
+            <div class="heading">
+
+                <h2>🔥 Trending Today</h2>
+
+                <a href="#">View All</a>
+
+            </div>
+
+            <div class="food-grid">
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/burger.jpg" alt="Burger">
+
+                    <div class="food-info">
+
+                        <h3>Classic Burger</h3>
+
+                        <p class="rating">
+                            ⭐ 4.8
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹120
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/pizza.jpg" alt="Pizza">
+
+                    <div class="food-info">
+
+                        <h3>Cheese Pizza</h3>
+
+                        <p class="rating">
+                            ⭐ 4.9
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹220
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="food-card">
+
+                    <div class="favorite">
+                        <i class="fa-regular fa-heart"></i>
+                    </div>
+
+                    <img src="assets/images/coffee.jpg" alt="Coffee">
+
+                    <div class="food-info">
+
+                        <h3>Cold Coffee</h3>
+
+                        <p class="rating">
+                            ⭐ 4.7
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                ₹90
+                            </span>
+
+                            <button class="add-btn">
+                                + ADD
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Live Order -->
+
+        <section class="live-order">
+
+            <div class="live-left">
+
+                <h2>
+                    📦 Current Order
+                </h2>
+
+                <h3>
+                    Order #1045
+                </h3>
+
+                <p>
+
+                    Cheese Burger × 2
+
+                </p>
+
+                <p>
+
+                    Cold Coffee × 1
+
+                </p>
+
+                <div class="progress-container">
+
+                    <div class="progress-bar">
+
+                    </div>
+
+                </div>
+
+                <div class="eta">
+
+                    <span>Status</span>
+
+                    <strong>Preparing</strong>
+
+                </div>
+
+                <div class="eta">
+
+                    <span>ETA</span>
+
+                    <strong id="timer">
+
+                        08:20
+
+                    </strong>
+
+                </div>
+
+                <button class="track-btn">
+
+                    Track Order
+
+                </button>
+
+            </div>
+
+            <div class="live-right">
+
+                <img src="assets/images/delivery.png" alt="Delivery">
+
+            </div>
+
+        </section>
+
+        <!-- Coupons -->
+
+        <section class="offers">
+
+            <h2>
+
+                🎁 Coupons For You
+
+            </h2>
+
+            <div class="offer-grid">
+
+                <div class="offer-card">
+
+                    <h3>
+
+                        FIRST50
+
+                    </h3>
+
+                    <p>
+
+                        Flat ₹50 OFF
+
+                    </p>
+
+                </div>
+
+                <div class="offer-card">
+
+                    <h3>
+
+                        COMBO20
+
+                    </h3>
+
+                    <p>
+
+                        20% OFF on Combos
+
+                    </p>
+
+                </div>
+
+                <div class="offer-card">
+
+                    <h3>
+
+                        FREEDEL
+
+                    </h3>
+
+                    <p>
+
+                        Free Pickup Priority
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Dashboard Stats -->
+
+        <section class="dashboard-stats">
+
+            <div class="stat-box">
+
+                <h2>24</h2>
+
+                <p>Orders</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>510</h2>
+
+                <p>Reward Points</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>₹1240</h2>
+
+                <p>Money Saved</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>4.9</h2>
+
+                <p>Average Rating</p>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+
+        <footer>
+
+            <p>
+
+                © 2026 CraveOn
+
+                • Smart Campus Food Ordering
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <script src="js/dashboard.js"></script>
+    <div class="cart-toast" id="cartToast">
+
+
+<h3>
+🛒 Added To Cart
+</h3>
+
+
+<p id="cartMessage">
+
+Food added successfully
+
+</p>
+
+
+</div>
+
+</body>
+
+</html>
